@@ -1,0 +1,5 @@
+out/
+*.class
+lib/mysql-connector-j*.jar
+config.local.properties
+.env
